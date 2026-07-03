@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salamandra Restaurant | Family Mexican in Downtown Dixon, IL</title>
+  <meta name="description" content="Family-owned Mexican restaurant in the heart of downtown Dixon, Illinois. Homemade salsas, enchiladas verdes, chimichangas, sizzling fajitas and street tacos — cash only, made with cariño." />
+  <meta name="theme-color" content="#7a1f1a" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:site_name" content="Salamandra Restaurant" />
+  <meta property="og:title" content="Salamandra Restaurant — Family Mexican in Downtown Dixon, IL" />
+  <meta property="og:description" content="A family-owned corner of Mexico in downtown Dixon — homemade salsas, enchiladas verdes, chimichangas & fajitas, served with cariño." />
+  <meta property="og:image" content="https://321david123.github.io/salamandra-dixon/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://321david123.github.io/salamandra-dixon/" />
+  <link rel="canonical" href="https://321david123.github.io/salamandra-dixon/" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Salamandra Restaurant — Downtown Dixon, IL" />
+  <meta name="twitter:description" content="Family-owned Mexican cooking, homemade salsas and warm hospitality in downtown Dixon." />
+  <meta name="twitter:image" content="https://321david123.github.io/salamandra-dixon/assets/og-image.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Mulish:wght@400;500;600;700;800&family=Yellowtail&display=swap" rel="stylesheet" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- If JS is disabled, never leave reveal content hidden -->
+  <noscript><style>
+    [data-reveal]{opacity:1!important;transform:none!important}
+    .hero__img{transform:scale(1.05)!important}
+  </style></noscript>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Salamandra Restaurant",
+    "servesCuisine": "Mexican",
+    "image": "https://321david123.github.io/salamandra-dixon/assets/og-image.jpg",
+    "telephone": "+1-815-285-0874",
+    "priceRange": "$$",
+    "paymentAccepted": "Cash",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "105 W 1st St",
+      "addressLocality": "Dixon",
+      "addressRegion": "IL",
+      "postalCode": "61021",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday","Thursday","Friday","Saturday"], "opens": "11:00", "closes": "20:00" }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/p/1Salamandradixon-100063674977098/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip link -->
+  <a href="#story" class="skip-link">Skip to content</a>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Salamandra Restaurant home">
+        <span class="nav__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#e8b23a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 40c6 2 9-3 14-3s9 6 15 3c5-3 6-9 3-13-2-2.6-6-3-8-1"/>
+            <path d="M18 40c-2 3-5 3-6 6M23 38c-2 3-1 6-4 8M40 38c2 3 5 2 6 6M35 38c2 3 1 6 4 9"/>
+            <circle cx="47" cy="26" r="1.6" fill="#e8b23a" stroke="none"/>
+          </svg>
+        </span>
+        <span class="nav__name">Salamandra</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#story">Story</a>
+        <a href="#signature">Signatures</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="tel:+18152850874" class="nav__call">(815) 285-0874</a>
+        <a href="#visit" class="btn btn--solid">Find Us</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="overlayMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-screen overlay menu -->
+  <div class="overlay" id="overlayMenu" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="overlay__close" id="overlayClose" aria-label="Close menu">&times;</button>
+    <nav class="overlay__nav" aria-label="Mobile">
+      <a href="#story">Story</a>
+      <a href="#signature">Signatures</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="overlay__cta">
+      <a href="tel:+18152850874" class="btn btn--ghost">Call (815) 285-0874</a>
+      <a href="#visit" class="btn btn--gold">Find Us Downtown</a>
+    </div>
+    <p class="overlay__addr">105 W 1st St · Downtown Dixon, IL</p>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__img" id="heroImg" src="assets/hero.jpg" alt="" fetchpriority="high" decoding="async" />
+        <div class="hero__scrim"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Downtown Dixon, Illinois &bull; Cocina de Familia</p>
+        <h1 class="hero__title">
+          <span class="hero__script">Salamandra</span>
+          <span class="hero__sub">Family Mexican Restaurant</span>
+        </h1>
+        <p class="hero__tagline">Homemade salsas, generous plates, and a warm welcome — hecho con cariño in the heart of downtown Dixon.</p>
+        <div class="hero__actions">
+          <a href="#signature" class="btn btn--gold btn--lg">See the Favorites</a>
+          <a href="#visit" class="btn btn--ghost btn--lg">Visit Us</a>
+        </div>
+        <div class="hero__rating">
+          <span class="stars" aria-hidden="true">★★★★☆</span>
+          <span>4.3 on Tripadvisor &bull; "Great authentic Mexican food!"</span>
+        </div>
+      </div>
+      <a href="#story" class="hero__scrollcue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="story">
+      <div class="story__wrap">
+        <div class="story__text">
+          <p class="kicker">Nuestra Historia</p>
+          <h2 class="story__title">A family kitchen on <em>First Street</em>.</h2>
+          <p data-reveal>Salamandra is a family-owned, family-run corner of Mexico set right in Dixon's downtown historic district. The owners are known around town for their warm, friendly hospitality — the kind that makes first-timers feel like regulars and regulars feel like <em>familia</em>.</p>
+          <p data-reveal>Everything starts with the salsas. Made in-house and famous locally for their bold, fresh taste — from a bright tomatillo verde to a serious habanero for the brave — they set the table for plates of enchiladas, chimichangas and sizzling fajitas built to be shared. Prices stay honest, portions stay generous, and the welcome stays the same.</p>
+          <a href="#signature" class="link-underline" data-reveal>Meet the favorites &rarr;</a>
+          <div class="story__stats">
+            <div class="stat">
+              <span class="stat__num">100%</span>
+              <span class="stat__label">Homemade salsas</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">4.3<span style="font-size:.5em">★</span></span>
+              <span class="stat__label">Guest rating</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">Downtown</span>
+              <span class="stat__label">Dixon historic district</span>
+            </div>
+          </div>
+        </div>
+        <div class="story__media" data-reveal>
+          <img src="assets/interior.jpg" alt="Inside Salamandra's warm, family-run dining room in downtown Dixon" loading="lazy" decoding="async" width="600" height="450" />
+          <div class="story__badge">
+            <span class="story__badge-script">Con cariño</span>
+            <span class="story__badge-sub">Family owned &amp; run</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SIGNATURES ============ -->
+    <section class="sig" id="signature">
+      <div class="sig__head">
+        <p class="kicker kicker--center">Lo Mejor de la Casa</p>
+        <h2 class="section-title">Plates the regulars order</h2>
+      </div>
+
+      <article class="sig__row">
+        <div class="sig__img" data-reveal>
+          <img src="assets/enchiladas.jpg" alt="Enchiladas verdes topped with tangy tomatillo salsa and melted cheese" loading="lazy" decoding="async" width="500" height="375" />
+        </div>
+        <div class="sig__copy">
+          <span class="sig__index">01</span>
+          <h3 class="sig__name">Enchiladas Verdes</h3>
+          <p>Corn tortillas rolled and bathed in Salamandra's tangy, house-made tomatillo salsa verde — a chile-verde favorite that regulars come back for again and again.</p>
+          <span class="sig__price">from $11.95</span>
+          <a href="#visit" class="link-underline sig__link">Come try them &rarr;</a>
+        </div>
+      </article>
+
+      <article class="sig__row sig__row--rev">
+        <div class="sig__img" data-reveal>
+          <img src="assets/chimichanga.jpg" alt="Golden, crispy chimichanga served with rice and refried beans" loading="lazy" decoding="async" width="500" height="625" />
+        </div>
+        <div class="sig__copy">
+          <span class="sig__index">02</span>
+          <h3 class="sig__name">Chimichangas</h3>
+          <p>Crisp, golden and generously filled — one of the most-loved plates on the menu, served with Mexican rice and refried beans. A downtown Dixon staple worth the trip.</p>
+          <span class="sig__price">house favorite</span>
+          <a href="#visit" class="link-underline sig__link">Find us downtown &rarr;</a>
+        </div>
+      </article>
+
+      <article class="sig__row">
+        <div class="sig__img" data-reveal>
+          <img src="assets/fajitas.jpg" alt="Sizzling fajitas with grilled steak, peppers and onions" loading="lazy" decoding="async" width="500" height="375" />
+        </div>
+        <div class="sig__copy">
+          <span class="sig__index">03</span>
+          <h3 class="sig__name">Sizzling Fajitas</h3>
+          <p>A fan favorite that arrives at the table still sizzling — grilled peppers and onions with your choice of steak or chicken, warm tortillas and all the fixings to build your own.</p>
+          <span class="sig__price">for the table</span>
+          <a href="#visit" class="link-underline sig__link">Reserve your night &rarr;</a>
+        </div>
+      </article>
+
+      <article class="sig__row sig__row--rev">
+        <div class="sig__img" data-reveal>
+          <img src="assets/tacos.jpg" alt="Street-style Mexican tacos with fresh cilantro and onion" loading="lazy" decoding="async" width="500" height="600" />
+        </div>
+        <div class="sig__copy">
+          <span class="sig__index">04</span>
+          <h3 class="sig__name">Street Tacos &amp; More</h3>
+          <p>From pork tacos to carne asada burritos, flautas and cheese enchiladas — authentic, honest Mexican cooking with a light, fresh feel. Ask about the daily plates.</p>
+          <span class="sig__price">everyday favorites</span>
+          <a href="tel:+18152850874" class="link-underline sig__link">Call to ask &rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ SALSA BANNER ============ -->
+    <section class="banner" aria-label="Homemade salsas">
+      <div class="banner__inner">
+        <span class="banner__script">La estrella de la casa</span>
+        <h2 class="banner__title">The salsas made in-house</h2>
+        <p>Guests call them "unbelievably good" — from a bright tomatillo verde to a fiery habanero. <strong>Made fresh, every day.</strong></p>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <div class="gallery__head">
+        <p class="kicker kicker--center">La Galería</p>
+        <h2 class="section-title">A taste of the table</h2>
+      </div>
+      <div class="swiper gallery__swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide gallery__slide"><img src="assets/enchiladas.jpg" alt="Enchiladas verdes with tomatillo salsa" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/salsas.jpg" alt="Salamandra's famous homemade salsas" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/fajitas.jpg" alt="Sizzling fajitas with peppers and onions" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/tacos.jpg" alt="Street-style Mexican tacos" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/chimichanga.jpg" alt="Crispy golden chimichanga plate" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/interior.jpg" alt="Salamandra's warm dining room" loading="lazy" decoding="async" /></div>
+          <div class="swiper-slide gallery__slide"><img src="assets/kitchen.jpg" alt="The family kitchen at work" loading="lazy" decoding="async" /></div>
+        </div>
+        <div class="gallery__nav">
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features" aria-label="What to know">
+      <div class="features__head">
+        <p class="kicker kicker--center">Bueno Saber</p>
+        <h2 class="section-title">Good to know</h2>
+      </div>
+      <div class="features__grid">
+        <div class="feature" data-reveal>
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v9a5 5 0 0 0 10 0V3M12 17v4M5 3h14"/></svg>
+          <h3>Dine-In</h3>
+          <p>A warm, colorful downtown dining room with friendly, attentive service.</p>
+        </div>
+        <div class="feature" data-reveal>
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <h3>Takeout &amp; Delivery</h3>
+          <p>Call ahead at (815) 285-0874 and take your favorites to go.</p>
+        </div>
+        <div class="feature" data-reveal>
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><path d="M7 15h3"/></svg>
+          <h3>Cash Only</h3>
+          <p>We keep prices honest by staying cash only — ATMs are steps away downtown.</p>
+        </div>
+        <div class="feature" data-reveal>
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 4 6 9a6 6 0 0 1-12 0c0-5 6-9 6-9z"/><path d="M9.5 13a2.5 2.5 0 0 0 5 0"/></svg>
+          <h3>Homemade Salsas</h3>
+          <p>Bold, fresh and made in-house daily — the reason regulars keep coming back.</p>
+        </div>
+        <div class="feature" data-reveal>
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c5-3 8-6.5 8-11a4 4 0 0 0-8-1 4 4 0 0 0-8 1c0 4.5 3 8 8 11z"/><path d="M12 9v8"/></svg>
+          <h3>Vegetarian Options</h3>
+          <p>Meat-free plates and made-to-order dishes — just ask the family.</p>
+        </div>
+        <div class="feature" data-reveal>
+          <svg class="feature__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 0 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <h3>Downtown Dixon</h3>
+          <p>105 W 1st St — right in the heart of the historic downtown district.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="reviews" id="reviews">
+      <div class="reviews__head">
+        <p class="kicker kicker--center kicker--light">Lo Que Dicen</p>
+        <h2 class="section-title section-title--light">Loved by Dixon</h2>
+      </div>
+      <div class="swiper reviews__swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide review">
+            <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="review__quote">"Great authentic Mexican food — and unbelievably good salsa."</blockquote>
+            <cite class="review__by">Dixon guest <span>· Tripadvisor</span></cite>
+          </div>
+          <div class="swiper-slide review">
+            <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="review__quote">"The absolute best quesobirrias ever — my favorite meal I've had from here."</blockquote>
+            <cite class="review__by">Local regular <span>· Restaurantji</span></cite>
+          </div>
+          <div class="swiper-slide review">
+            <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="review__quote">"Very authentic Mexican food with a light and fresh feel. Staff is fantastic."</blockquote>
+            <cite class="review__by">Dixon guest <span>· Tripadvisor</span></cite>
+          </div>
+          <div class="swiper-slide review">
+            <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="review__quote">"Family owned and generous in the community. Friendly and inviting — a must-visit."</blockquote>
+            <cite class="review__by">Dixon guest <span>· Restaurantji</span></cite>
+          </div>
+        </div>
+        <div class="swiper-pagination reviews__pag"></div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="visit" id="visit">
+      <div class="visit__grid">
+        <div class="visit__info">
+          <p class="kicker">Visítanos</p>
+          <h2 class="section-title">Find us downtown</h2>
+          <div class="visit__block">
+            <h3>Address</h3>
+            <p><a href="https://www.google.com/maps?q=Salamandra+Restaurant,+105+W+1st+St,+Dixon,+IL+61021" target="_blank" rel="noopener">105 W 1st St<br />Dixon, IL 61021</a></p>
+          </div>
+          <div class="visit__block">
+            <h3>Phone</h3>
+            <p><a href="tel:+18152850874">(815) 285-0874</a></p>
+          </div>
+          <div class="visit__block">
+            <h3>Hours</h3>
+            <table class="hours">
+              <tbody>
+                <tr><th scope="row">Sun – Tue</th><td class="closed">Closed</td></tr>
+                <tr><th scope="row">Wednesday</th><td>11:00 AM – 8:00 PM</td></tr>
+                <tr><th scope="row">Thursday</th><td>11:00 AM – 8:00 PM</td></tr>
+                <tr><th scope="row">Friday</th><td>11:00 AM – 8:00 PM</td></tr>
+                <tr><th scope="row">Saturday</th><td>11:00 AM – 8:00 PM</td></tr>
+              </tbody>
+            </table>
+            <p class="visit__note">Cash only — several ATMs are within half a block downtown.</p>
+          </div>
+          <div class="visit__actions">
+            <a href="tel:+18152850874" class="btn btn--solid">Call to Order</a>
+            <a href="https://www.google.com/maps?q=Salamandra+Restaurant,+105+W+1st+St,+Dixon,+IL+61021" target="_blank" rel="noopener" class="btn btn--outline">Get Directions</a>
+          </div>
+        </div>
+        <div class="visit__map">
+          <iframe
+            title="Map to Salamandra Restaurant, 105 W 1st St, Dixon, IL"
+            src="https://www.google.com/maps?q=Salamandra+Restaurant,+105+W+1st+St,+Dixon,+IL+61021&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <span class="nav__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#e8b23a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 40c6 2 9-3 14-3s9 6 15 3c5-3 6-9 3-13-2-2.6-6-3-8-1"/>
+            <path d="M18 40c-2 3-5 3-6 6M23 38c-2 3-1 6-4 8M40 38c2 3 5 2 6 6M35 38c2 3 1 6 4 9"/>
+            <circle cx="47" cy="26" r="1.6" fill="#e8b23a" stroke="none"/>
+          </svg>
+        </span>
+        <span class="footer__script">Salamandra</span>
+        <p class="footer__tag">Family-owned Mexican cooking in the heart of downtown Dixon, Illinois.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p>105 W 1st St<br />Dixon, IL 61021</p>
+        <p><a href="tel:+18152850874">(815) 285-0874</a></p>
+      </div>
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <p>Wed–Sat<br />11:00 AM – 8:00 PM</p>
+        <p>Sun–Tue · Closed</p>
+      </div>
+      <div class="footer__col">
+        <h4>Follow</h4>
+        <ul class="footer__links">
+          <li><a href="https://www.facebook.com/p/1Salamandradixon-100063674977098/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.google.com/maps?q=Salamandra+Restaurant,+105+W+1st+St,+Dixon,+IL+61021" target="_blank" rel="noopener">Google Maps</a></li>
+          <li><a href="tel:+18152850874">Call Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <p>&copy; <span id="year">2026</span> Salamandra Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile action bar -->
+  <div class="actionbar" aria-label="Quick actions">
+    <a href="tel:+18152850874" class="actionbar__btn"><svg class="actionbar__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h3l1.4 4-2 1.4a11 11 0 0 0 5.2 5.2l1.4-2 4 1.4v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4z"/></svg>Call</a>
+    <a href="#signature" class="actionbar__btn actionbar__btn--primary"><svg class="actionbar__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16M6 11a6 6 0 0 1 12 0M9 15h6"/></svg>Menu</a>
+    <a href="https://www.google.com/maps?q=Salamandra+Restaurant,+105+W+1st+St,+Dixon,+IL+61021" target="_blank" rel="noopener" class="actionbar__btn"><svg class="actionbar__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 0 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+  <!-- visibility failsafe: show content even if JS is delayed/blocked -->
+  <script>setTimeout(function(){document.querySelectorAll("[data-reveal]").forEach(function(e){e.classList.add("is-visible")});var h=document.querySelector(".hero__img");if(h){h.style.opacity="1";h.style.visibility="visible"}},2200);</script>
+</body>
+</html>
